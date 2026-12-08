@@ -11,7 +11,7 @@ concurrency:
 jobs:
   staticCodeValidation:
     name: Validation jobs
-    uses: navikt/sf-platform/.github/workflows/ciStaticCodeValidation.yml@da8ce97ac547e91ac7574c19b208642d5551878b
+    uses: navikt/sf-platform/.github/workflows/ciStaticCodeValidation.yml@03fcd36c4c6e7db7e7286bb50fd5e0222cb21193
     permissions:
       contents: read
       security-events: write
